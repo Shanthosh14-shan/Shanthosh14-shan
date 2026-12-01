@@ -2,9 +2,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="[DARK_BANNER_URL]">
-    <source media="(prefers-color-scheme: light)" srcset="[LIGHT_BANNER_URL]">
-    <img width="100%" alt="Profile Banner" src="[DEFAULT_BANNER_URL]">
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=250&section=header&text=FULL%20STACK%20DEVELOPER&fontSize=38&fontColor=1A1B27&fontAlignY=40&animation=fadeIn">
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=250&section=header&text=FULL%20STACK%20DEVELOPER&fontSize=38&fontColor=6D3152&fontAlignY=40&animation=fadeIn">
+    <img width="100%" alt="Profile Banner" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,25,30&height=250&section=header&text=FULL%20STACK%20DEVELOPER&fontSize=38&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn">
   </picture>
 </div>
 
@@ -20,9 +20,9 @@
 
 <br>
 
-[![Followers](https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1B27)](https://github.com/[YOUR_USERNAME]?tab=followers)
-[![Stars](https://img.shields.io/github/stars/[YOUR_USERNAME]?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1A1B27)](https://github.com/[YOUR_USERNAME]?tab=repositories)
-![Profile Views](https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS)
+[![Followers](https://img.shields.io/github/followers/Shanthosh14-shan?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1B27)](https://github.com/Shanthosh14-shan?tab=followers)
+[![Stars](https://img.shields.io/github/stars/Shanthosh14-shan?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1A1B27)](https://github.com/Shanthosh14-shan?tab=repositories)
+![Profile Views](https://komarev.com/ghpvc/?username=Shanthosh14-shan&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS)
 
 <br><br>
 
