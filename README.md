@@ -16,7 +16,9 @@
 
 # Hey there, I'm SHANTHOSH KUMAR R 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Full Stack Developer;Frontend & Backend Developer;Passionate+About+Technology;Always+Learning+Something+New!" alt="Typing SVG" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=E75480&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Frontend+%26+Backend+Developer;Passionate+About+Technology;Always+Learning+Something+New!&repeat=true&random=false" alt="Typing SVG" />
+</p>
 
 <br>
 
