@@ -59,7 +59,7 @@ I love exploring new technologies, building creative projects, and continuously 
 
 <td width="35%" align="center" valign="middle">
 
-<img src="./new/shan_image.png" width="100%" alt="Shan Coding Illustration">
+<img src="./new/shan_image.png" width="100%" alt="my picture">
 
 </td>
 </tr>
