@@ -99,7 +99,7 @@ I love exploring new technologies, building creative projects, and continuously 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&ring_color=EF93C4&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shanthosh14-shan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&ring_color=EF93C4&include_all_commits=true" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" />
 
@@ -189,27 +189,27 @@ jobs:
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/">
+<a href="https://www.linkedin.com/in/shanthoshkumar14/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="https://x.com/[YOUR_X_USERNAME]">
+<!-- <a href="https://x.com/[YOUR_X_USERNAME]">
   <img src="https://img.shields.io/badge/X-Follow-F8BBD0?style=for-the-badge&logo=x&logoColor=black" />
-</a>
+</a> -->
 
-<a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
+<a href="https://www.instagram.com/itz._shan__/">
   <img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
-<a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
+<!-- <a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
   <img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" />
-</a>
+</a> -->
 
-<a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
+<!-- <a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
   <img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" />
-</a>
+</a> -->
 
-<a href="mailto:[YOUR_EMAIL]">
+<a href="mailto:rshanthoshkumar8@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=black" />
 </a>
 
