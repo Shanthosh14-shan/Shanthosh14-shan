@@ -101,13 +101,13 @@ I love exploring new technologies, building creative projects, and continuously 
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shanthosh14-shan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&ring_color=EF93C4&include_all_commits=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shanthosh14-shan&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" />
 
 <br><br>
 
 ### 🔥 Contribution Streak
 
-<img width="75%" src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=dark&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0" />
+<img width="75%" src="https://streak-stats.demolab.com?user=Shanthosh14-shan&theme=dark&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0" />
 
 </div>
 
@@ -119,7 +119,7 @@ I love exploring new technologies, building creative projects, and continuously 
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shanthosh14-shan&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" />
 
 </div>
 
@@ -131,14 +131,14 @@ I love exploring new technologies, building creative projects, and continuously 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+<img src="https://raw.githubusercontent.com/Shanthosh14-shan/Shanthosh14-shan/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 
 </div>
 
 <!--
 GITHUB ACTION SETUP:
 
-1. Create a repository named exactly [YOUR_USERNAME].
+1. Create a repository named exactly Shanthosh14-shan.
 2. Create .github/workflows/snake.yml
 3. Add the following workflow.
 4. Enable GitHub Actions and run the workflow.
@@ -231,7 +231,7 @@ If you like my projects, consider giving them a ⭐!
 
 Your support motivates me to keep learning, building, and sharing.
 
-[![GitHub](https://img.shields.io/badge/Explore_My_Repositories-EF93C4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/[YOUR_USERNAME]?tab=repositories)
+[![GitHub](https://img.shields.io/badge/Explore_My_Repositories-EF93C4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shanthosh14-shan?tab=repositories)
 
 </div>
 
